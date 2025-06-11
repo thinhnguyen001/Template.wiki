@@ -1,4 +1,4 @@
-Clone: ```git clone git@bitbucket.org:percasgames/percas-template.git```
+Clone: ```git clone git@github.com:percaslong/percas-template.git```
 
 # Cấu trúc các thư mục #
 
